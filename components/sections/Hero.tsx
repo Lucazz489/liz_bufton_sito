@@ -24,7 +24,7 @@ export default function Hero() {
           </p>
           <h1 className="mt-2 mb-3 text-[1.75em] leading-[1.1] font-semibold">Ready for what comes next?</h1>
           <p>
-            I work with professional women navigating the moments that shape what comes next — progression, greater
+            I work with professional women navigating the moments that shape what comes next: progression, greater
             responsibility, change and new direction.
           </p>
           <p>

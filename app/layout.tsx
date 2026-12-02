@@ -18,7 +18,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: "Liz Bufton – Women’s Leadership & Personal Development",
+    default: "Liz Bufton | Women’s Leadership & Personal Development",
     template: "%s | Liz Bufton",
   },
   description:

@@ -20,18 +20,18 @@ const THEMES = [
 
 const TAKEAWAYS = [
   { title: "You know where you’re going", text: "Not a vague ambition. A real direction, with the clarity to back it." },
-  { title: "You understand yourself better", text: "The patterns, the doubts, the moments that trip you up — and what to do with them." },
+  { title: "You understand yourself better", text: "The patterns, the doubts, the moments that trip you up, and what to do with them." },
   { title: "You can handle the hard stuff", text: "Difficult conversations. Tough decisions. Rooms where you have to hold your ground." },
-  { title: "You have a plan", text: "Concrete next step. Not a motivational poster — something you can actually use." },
+  { title: "You have a plan", text: "Concrete next step. Not a motivational poster. Something you can actually use." },
   { title: "You keep the tools", text: "Your guided journal, delivered to your door. And the resources to keep going after we finish." },
 ];
 
 const CHANGES = [
-  { title: "Speak with authority in senior meetings", text: "Not performing confidence. Actually having it — and knowing your voice belongs in the room." },
+  { title: "Speak with authority in senior meetings", text: "Not performing confidence. Actually having it, and knowing your voice belongs in the room." },
   { title: "Lead the people who used to be your peers", text: "One of the hardest transitions in leadership. We work through it directly." },
   { title: "Make decisions without spiralling", text: "Trust your judgement. Act on it. Stop replaying it at midnight." },
   { title: "Handle difficult conversations without avoiding them", text: "Say the hard thing. Hold the boundary. Keep the relationship." },
-  { title: "Own your leadership identity", text: "Not a version of someone else’s. Yours — clear, grounded, and yours to build on." },
+  { title: "Own your leadership identity", text: "Not a version of someone else’s. Yours: clear, grounded, and yours to build on." },
 ];
 
 const TOOLKIT = [
@@ -162,8 +162,8 @@ export default function ProgrammePage() {
         </Heading>
         <Prose className="mt-8">
           <p>
-            You&rsquo;re not here because something is wrong with you. You&rsquo;re here because something has shifted
-            &mdash; a new role, a bigger remit, a moment where you caught yourself thinking: can I actually do this?
+            You&rsquo;re not here because something is wrong with you. You&rsquo;re here because something has shifted:
+            a new role, a bigger remit, a moment where you caught yourself thinking: can I actually do this?
           </p>
           <p className="text-fg">
             This is six weeks, built entirely around you. What you&rsquo;re stepping into, what&rsquo;s holding you back,
@@ -178,18 +178,18 @@ export default function ProgrammePage() {
           <div className="lg:col-span-5">
             <Heading>Who Is the Programme For?</Heading>
             <p className="mt-8 font-serif text-[1.45rem] leading-[1.4]">
-              Women who have just stepped into leadership &mdash; or are about to. Women who know they&rsquo;re capable
+              Women who have just stepped into leadership, or are about to. Women who know they&rsquo;re capable
               but want to feel it, not just know it.
             </p>
           </div>
           <Prose className="max-w-[36rem] lg:col-span-6 lg:col-start-7 lg:pt-6">
             <p>
               If you&rsquo;ve recently been promoted, taken on a bigger team, or found yourself in rooms where you&rsquo;re
-              suddenly the one expected to lead &mdash; this is for you. You might be questioning your decisions more than
+              suddenly the one expected to lead, this is for you. You might be questioning your decisions more than
               you used to. Second-guessing how you come across. Wondering if everyone else feels more certain than you do.
             </p>
             <p className="text-fg">
-              For organisations investing in their women stepping into leadership &mdash; this is where that investment
+              For organisations investing in their women stepping into leadership, this is where that investment
               lands.
             </p>
           </Prose>
@@ -221,7 +221,7 @@ export default function ProgrammePage() {
         <div className="mx-auto max-w-7xl px-6 py-24 lg:px-10 lg:py-32">
           <Heading center>What changes</Heading>
           <p className="mx-auto mt-8 max-w-[56ch] text-center text-[1.1rem] leading-[1.75] text-alt-muted">
-            This is what women tell us shifts. Not in theory &mdash; in the room, in the meeting, in the moment it
+            This is what women tell us shifts. Not in theory, but in the room, in the meeting, in the moment it
             matters.
           </p>
           <ul className="mt-16 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-5">
@@ -265,7 +265,7 @@ export default function ProgrammePage() {
         </div>
       </section>
 
-      {/* 5. How It All Comes Together — TODO: nuova foto in arrivo da Liz */}
+      {/* 5. How It All Comes Together. TODO: nuova foto in arrivo da Liz */}
       <SplitPanel
         media={
           <img

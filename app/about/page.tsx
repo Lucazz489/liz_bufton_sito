@@ -82,7 +82,7 @@ export default function AboutPage() {
         </Heading>
         <Prose className="mt-8 lining-nums">
           <p>
-            I&rsquo;ve spent more than 12 years working with professionals across Europe &mdash; from people stepping into
+            I&rsquo;ve spent more than 12 years working with professionals across Europe, from people stepping into
             their first management role to senior executives navigating complex organisations. My clients have included
             people at PwC and DHL Express.
           </p>
@@ -91,13 +91,13 @@ export default function AboutPage() {
             count.
           </p>
           <p>
-            What I kept seeing &mdash; especially with women &mdash; was this: they were more than ready. They had the
+            What I kept seeing, especially with women, was this: they were more than ready. They had the
             skills, the experience, the intelligence. What they were missing was the confidence to own it. The ability to
-            walk into a room and lead &mdash; not perform leadership, actually lead.
+            walk into a room and lead. Not perform leadership, actually lead.
           </p>
           <p className="font-serif text-[1.45rem] leading-[1.35] text-fg">That&rsquo;s why I built Her Way Ahead.</p>
           <p>
-            I work with women in that specific moment &mdash; newly promoted, stepping up, suddenly visible in a way they
+            I work with women in that specific moment: newly promoted, stepping up, suddenly visible in a way they
             haven&rsquo;t been before. The uncertainty is real. So is the potential. My job is to help her see what I see.
           </p>
           <p>
@@ -105,7 +105,7 @@ export default function AboutPage() {
             Neurolanguage Coach&reg;, and I bring over a decade of experience into every session.
           </p>
           <p>
-            For organisations looking to invest in the women stepping into leadership &mdash; I&rsquo;d love to talk about
+            For organisations looking to invest in the women stepping into leadership, I&rsquo;d love to talk about
             what that could look like for your people.
           </p>
         </Prose>

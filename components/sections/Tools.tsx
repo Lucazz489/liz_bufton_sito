@@ -9,7 +9,7 @@ export default function Tools() {
           development.
         </h2>
         <p className="mb-5 text-[1.0625rem] leading-[1.75] text-muted">
-          Explore the thinking behind areas such as clarity, confidence, mindset, communication, wellbeing and change —
+          Explore the thinking behind areas such as clarity, confidence, mindset, communication, wellbeing and change:
           and discover what works for you.
         </p>
         <p className="mt-2 font-serif text-[1.9rem] leading-tight font-medium text-gold italic">Learn. Explore. Apply.</p>

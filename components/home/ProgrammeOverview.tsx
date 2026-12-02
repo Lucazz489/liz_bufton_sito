@@ -48,7 +48,7 @@ export default function ProgrammeOverview() {
             </p>
             <p>
               Each element works together to help women build self-awareness, strengthen confidence and turn insights
-              into meaningful action &mdash; in the workplace and beyond.
+              into meaningful action, in the workplace and beyond.
             </p>
           </div>
           <Link href="/programme/" className="cta mt-9">Explore the Programme</Link>

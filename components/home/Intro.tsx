@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 /** Presentazione del programma con le qualifiche di Liz, poi "Does This Sound Familiar?". */
-export const CREDENTIALS = ["Neurolanguage Coach – ICF Accredited", "Corporate Communication Coach"];
+export const CREDENTIALS = ["Neurolanguage Coach, ICF Accredited", "Corporate Communication Coach"];
 
 /** Le qualifiche di Liz, in serif ben leggibile, ognuna con un pallino oro. */
 export function CredentialLine({ center = false }: { center?: boolean }) {

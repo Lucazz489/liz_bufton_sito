@@ -18,16 +18,16 @@ export default function HomeHero() {
         </p>
         <div className="mt-5 max-w-[48ch] space-y-4 text-[1.1rem] leading-[1.65] text-muted lg:text-[1.15rem]">
           <p>
-            You&rsquo;ve been promoted &mdash; or you&rsquo;re about to be. And somewhere between the excitement and the
+            You&rsquo;ve been promoted, or you&rsquo;re about to be. And somewhere between the excitement and the
             diary full of new responsibilities, a quieter question has crept in.
           </p>
           <p className="font-serif text-[1.45rem] leading-[1.3] text-fg italic">Am I ready for this?</p>
           <p>
-            The self-doubt nobody sees. The meetings you replay. The feeling everyone else is more certain than you
-            &mdash; even though you&rsquo;re the one who was promoted.
+            The self-doubt nobody sees. The meetings you replay. The feeling everyone else is more certain than you,
+            even though you&rsquo;re the one who was promoted.
           </p>
           <p className="text-fg">This is where that changes.</p>
-          <p className="text-fg">For women ready to back themselves &mdash; and organisations ready to back them.</p>
+          <p className="text-fg">For women ready to back themselves, and organisations ready to back them.</p>
         </div>
         <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-5">
           <Link href="/programme/" className="cta">Explore the Programme</Link>

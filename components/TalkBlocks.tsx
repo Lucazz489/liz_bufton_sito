@@ -16,7 +16,7 @@ export default function TalkBlocks({ title, dark = false }: { title?: string; da
     {
       label: "For organisations",
       lead: "Investing in the women stepping into leadership?",
-      text: "Let’s talk about what your people need — and how this programme delivers it.",
+      text: "Let’s talk about what your people need, and how this programme delivers it.",
     },
   ];
   return (
