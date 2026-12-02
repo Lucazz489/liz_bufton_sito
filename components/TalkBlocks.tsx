@@ -11,12 +11,12 @@ export default function TalkBlocks({ title, dark = false }: { title?: string; da
     {
       label: "For individuals",
       lead: "Ready to invest in yourself?",
-      text: "Book a free call and we’ll talk through where you are and whether this programme is the right fit.",
+      text: "Book a free call. We’ll talk about where you are, what’s shifted, and whether this is the right next step for you.",
     },
     {
       label: "For organisations",
-      lead: "Supporting women leaders in your organisation?",
-      text: "Let’s talk about a tailored programme for your people.",
+      lead: "Investing in the women stepping into leadership?",
+      text: "Let’s talk about what your people need — and how this programme delivers it.",
     },
   ];
   return (
