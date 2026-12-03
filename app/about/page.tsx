@@ -7,7 +7,7 @@ import { Eyebrow, Heading, Prose, SplitPanel } from "@/components/ui";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Liz Bufton: Leadership & Development Coach, ICF-accredited, with more than 12 years of teaching, training and coaching professionals across Europe.",
+    "Liz Bufton: Women’s Leadership & Development Coach and Neurolanguage Coach ICF accredited, with more than 12 years of teaching, training and coaching professionals across Europe.",
 };
 
 /* Icone semplici a linea per "What I Believe" (dentro cerchi colorati) */
@@ -73,7 +73,7 @@ export default function AboutPage() {
         <p className="mt-3 text-[0.95rem] leading-[1.7] text-muted lining-nums">
           <span className="whitespace-nowrap">Women&rsquo;s Leadership &amp; Development Coach</span>{" "}
           <span className="mx-0.5 text-gold">|</span>{" "}
-          <span className="whitespace-nowrap">ICF-Accredited</span>{" "}
+          <span className="whitespace-nowrap">Neurolanguage Coach ICF Accredited</span>{" "}
           <span className="mx-0.5 text-gold">|</span>{" "}
           <span className="whitespace-nowrap">12+ years&rsquo; experience</span>
         </p>
@@ -101,8 +101,8 @@ export default function AboutPage() {
             haven&rsquo;t been before. The uncertainty is real. So is the potential. My job is to help her see what I see.
           </p>
           <p>
-            I&rsquo;m based in Italy and work with women across the UK and Europe. I&rsquo;m ICF-accredited, a certified
-            Neurolanguage Coach&reg;, and I bring over a decade of experience into every session.
+            I&rsquo;m based in Italy and work with women across the UK and Europe. I&rsquo;m a certified
+            Neurolanguage Coach&reg;, ICF accredited, and I bring over a decade of experience into every session.
           </p>
           <p>
             For organisations looking to invest in the women stepping into leadership, I&rsquo;d love to talk about

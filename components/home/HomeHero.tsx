@@ -52,7 +52,7 @@ export default function HomeHero() {
           <span className="block font-serif text-[1.25rem] text-fg">Liz Bufton</span>
           <span className="whitespace-nowrap">Women&rsquo;s Leadership &amp; Development Coach</span>{" "}
           <span className="mx-0.5 text-gold">|</span>{" "}
-          <span className="whitespace-nowrap">ICF-Accredited</span>{" "}
+          <span className="whitespace-nowrap">Neurolanguage Coach ICF Accredited</span>{" "}
           <span className="mx-0.5 text-gold">|</span>{" "}
           <span className="whitespace-nowrap">12+ years&rsquo; experience</span>
         </figcaption>
