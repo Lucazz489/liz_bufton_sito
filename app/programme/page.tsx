@@ -19,19 +19,19 @@ const THEMES = [
 ];
 
 const TAKEAWAYS = [
-  { title: "You know where you’re going", text: "Not a vague ambition. A real direction, with the clarity to back it." },
+  { title: "You know where you’re going", text: "A real direction, and the clarity to back it." },
   { title: "You understand yourself better", text: "The patterns, the doubts, the moments that trip you up, and what to do with them." },
   { title: "You can handle the hard stuff", text: "Difficult conversations. Tough decisions. Rooms where you have to hold your ground." },
-  { title: "You have a plan", text: "Concrete next step. Not a motivational poster. Something you can actually use." },
+  { title: "You have a plan", text: "Concrete next steps you can actually use." },
   { title: "You keep the tools", text: "Your guided journal, delivered to your door. And the resources to keep going after we finish." },
 ];
 
 const CHANGES = [
-  { title: "Speak with authority in senior meetings", text: "Not performing confidence. Actually having it, and knowing your voice belongs in the room." },
+  { title: "Speak with authority in senior meetings", text: "Real confidence, and knowing your voice belongs in the room." },
   { title: "Lead the people who used to be your peers", text: "One of the hardest transitions in leadership. We work through it directly." },
   { title: "Make decisions without spiralling", text: "Trust your judgement. Act on it. Stop replaying it at midnight." },
   { title: "Handle difficult conversations without avoiding them", text: "Say the hard thing. Hold the boundary. Keep the relationship." },
-  { title: "Own your leadership identity", text: "Not a version of someone else’s. Yours: clear, grounded, and yours to build on." },
+  { title: "Own your leadership identity", text: "Your own way of leading: clear, grounded and yours to build on." },
 ];
 
 const TOOLKIT = [
@@ -221,8 +221,7 @@ export default function ProgrammePage() {
         <div className="mx-auto max-w-7xl px-6 py-24 lg:px-10 lg:py-32">
           <Heading center>What changes</Heading>
           <p className="mx-auto mt-8 max-w-[56ch] text-center text-[1.1rem] leading-[1.75] text-alt-muted">
-            This is what women tell us shifts. Not in theory, but in the room, in the meeting, in the moment it
-            matters.
+            This is what women tell us shifts: in the room, in the meeting, in the moment it matters.
           </p>
           <ul className="mt-16 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-5">
             {CHANGES.map((c) => (

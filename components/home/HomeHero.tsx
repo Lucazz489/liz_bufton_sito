@@ -9,8 +9,12 @@ export default function HomeHero() {
   return (
     <section className="mx-auto grid max-w-7xl items-center gap-14 px-6 pt-14 pb-20 lg:grid-cols-12 lg:gap-8 lg:px-10 lg:pt-20 lg:pb-28">
       <div className="lg:col-span-7">
-        <h1 className="font-serif text-[clamp(2.7rem,5.6vw,5rem)] leading-[1] font-normal tracking-[-0.02em] text-balance">
-          Her Way Ahead <em className="text-label">for Women Stepping into Leadership</em>
+        {/* Nome dell'attivita' grande, poi il sottotitolo su una sola riga (da schermi larghi) */}
+        <h1 className="font-serif font-normal tracking-[-0.02em]">
+          <span className="block text-[clamp(3rem,6.2vw,5.4rem)] leading-[1]">Her Way Ahead</span>
+          <em className="mt-3 block text-[clamp(1.75rem,3vw,2.6rem)] leading-[1.15] text-label lg:whitespace-nowrap">
+            For Women Stepping into Leadership
+          </em>
         </h1>
         <span aria-hidden="true" className="mt-8 block h-px w-20 bg-gold" />
         <p className="mt-8 font-serif text-[clamp(1.4rem,2vw,1.75rem)] leading-[1.3] italic">

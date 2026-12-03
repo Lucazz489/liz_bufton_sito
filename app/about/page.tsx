@@ -93,7 +93,7 @@ export default function AboutPage() {
           <p>
             What I kept seeing, especially with women, was this: they were more than ready. They had the
             skills, the experience, the intelligence. What they were missing was the confidence to own it. The ability to
-            walk into a room and lead. Not perform leadership, actually lead.
+            walk into a room and actually lead.
           </p>
           <p className="font-serif text-[1.45rem] leading-[1.35] text-fg">That&rsquo;s why I built Her Way Ahead.</p>
           <p>
