@@ -71,7 +71,7 @@ export default function AboutPage() {
       >
         <Eyebrow>About Liz</Eyebrow>
         <p className="mt-3 text-[0.95rem] leading-[1.7] text-muted lining-nums">
-          <span className="whitespace-nowrap">Leadership &amp; Development Coach</span>{" "}
+          <span className="whitespace-nowrap">Women&rsquo;s Leadership &amp; Development Coach</span>{" "}
           <span className="mx-0.5 text-gold">|</span>{" "}
           <span className="whitespace-nowrap">ICF-Accredited</span>{" "}
           <span className="mx-0.5 text-gold">|</span>{" "}
@@ -82,16 +82,31 @@ export default function AboutPage() {
         </Heading>
         <Prose className="mt-8 lining-nums">
           <p>
-            For more than 12 years I&rsquo;ve worked as a teacher, trainer and coach with professionals across Europe,
-            from emerging managers to senior executives and CEOs. My clients have included people at PwC and DHL
-            Express. Much of that work has been about communication: saying what you mean, handling difficult
-            conversations and managing the expectations that come with a role.
+            I&rsquo;ve spent more than 12 years working with professionals across Europe, from people stepping into
+            their first management role to senior executives navigating complex organisations. My clients have included
+            people at PwC and DHL Express.
+          </p>
+          <p className="text-fg">
+            Most of that work has had one thing at its core: helping capable people trust themselves in the moments that
+            count.
           </p>
           <p>
-            What I&rsquo;ve learned is that being very good at your job doesn&rsquo;t always mean feeling confident in
-            every situation. Someone can be highly capable and still hold back in a meeting or struggle with one
-            particular relationship. I&rsquo;ve also had my own share of change and unexpected turns, and they taught me
-            to question my own thinking.
+            What I kept seeing, especially with women, was this: they were more than ready. They had the
+            skills, the experience, the intelligence. What they were missing was the confidence to own it. The ability to
+            walk into a room and actually lead.
+          </p>
+          <p className="font-serif text-[1.45rem] leading-[1.35] text-fg">That&rsquo;s why I built Her Way Ahead.</p>
+          <p>
+            I work with women in that specific moment: newly promoted, stepping up, suddenly visible in a way they
+            haven&rsquo;t been before. The uncertainty is real. So is the potential. My job is to help her see what I see.
+          </p>
+          <p>
+            I&rsquo;m based in Italy and work with women across the UK and Europe. I&rsquo;m ICF-accredited, a certified
+            Neurolanguage Coach&reg;, and I bring over a decade of experience into every session.
+          </p>
+          <p>
+            For organisations looking to invest in the women stepping into leadership, I&rsquo;d love to talk about
+            what that could look like for your people.
           </p>
         </Prose>
       </SplitPanel>

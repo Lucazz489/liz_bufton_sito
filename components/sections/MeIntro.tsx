@@ -26,7 +26,7 @@ export default function MeIntro({ as: Heading = "h2", withLink = true }: { as?: 
             understand themselves more deeply and grow professionally and personally.
           </p>
           <p className="mb-5 text-[1.0625rem] leading-[1.75] text-alt-muted">
-            I wanted to bring that experience into something focused and practical for women — combining coaching,
+            I wanted to bring that experience into something focused and practical for women, combining coaching,
             reflection and learning in a six-week experience that has a clear direction while remaining completely
             personal.
           </p>

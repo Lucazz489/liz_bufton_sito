@@ -19,11 +19,19 @@ const THEMES = [
 ];
 
 const TAKEAWAYS = [
-  { title: "Clarity and direction", text: "A better understanding of her strengths, priorities and what she wants to achieve." },
-  { title: "Greater self-awareness", text: "Insight into the thoughts, habits and reactions that influence her choices." },
-  { title: "Confidence to approach challenges differently", text: "New perspectives and practical approaches she can use at work." },
-  { title: "A personal development plan", text: "Clear steps to continue moving forward." },
-  { title: "Resources for continued development", text: "Her Reflective Journal and ongoing access to the Momentum Toolkit." },
+  { title: "You know where you’re going", text: "A real direction, and the clarity to back it." },
+  { title: "You understand yourself better", text: "The patterns, the doubts, the moments that trip you up, and what to do with them." },
+  { title: "You can handle the hard stuff", text: "Difficult conversations. Tough decisions. Rooms where you have to hold your ground." },
+  { title: "You have a plan", text: "Concrete next steps you can actually use." },
+  { title: "You keep the tools", text: "Your guided journal, delivered to your door. And the resources to keep going after we finish." },
+];
+
+const CHANGES = [
+  { title: "Speak with authority in senior meetings", text: "Real confidence, and knowing your voice belongs in the room." },
+  { title: "Lead the people who used to be your peers", text: "One of the hardest transitions in leadership. We work through it directly." },
+  { title: "Make decisions without spiralling", text: "Trust your judgement. Act on it. Stop replaying it at midnight." },
+  { title: "Handle difficult conversations without avoiding them", text: "Say the hard thing. Hold the boundary. Keep the relationship." },
+  { title: "Own your leadership identity", text: "Your own way of leading: clear, grounded and yours to build on." },
 ];
 
 const TOOLKIT = [
@@ -150,20 +158,16 @@ export default function ProgrammePage() {
         }
       >
         <Heading>
-          Every woman&rsquo;s journey is different. <em className="text-label">Her development should reflect that.</em>
+          Every woman&rsquo;s journey is different. <em className="text-label">Her programme should be too.</em>
         </Heading>
         <Prose className="mt-8">
           <p>
-            Some women are ready for greater responsibility but hesitate to put themselves forward. Others want to speak
-            up more confidently, handle difficult conversations or trust their judgement when making decisions.
-          </p>
-          <p>
-            And sometimes, it&rsquo;s about taking the opportunity to consider where they are in their careers, what
-            they want and what they&rsquo;d like to do differently.
+            You&rsquo;re not here because something is wrong with you. You&rsquo;re here because something has shifted:
+            a new role, a bigger remit, a moment where you caught yourself thinking: can I actually do this?
           </p>
           <p className="text-fg">
-            This six-week programme combines personal coaching, guided reflection and practical learning to help women
-            build on their strengths, develop new skills and approach challenges with greater confidence.
+            This is six weeks, built entirely around you. What you&rsquo;re stepping into, what&rsquo;s holding you back,
+            and what you need to feel ready.
           </p>
         </Prose>
       </SplitPanel>
@@ -174,24 +178,19 @@ export default function ProgrammePage() {
           <div className="lg:col-span-5">
             <Heading>Who Is the Programme For?</Heading>
             <p className="mt-8 font-serif text-[1.45rem] leading-[1.4]">
-              The programme is designed for professional women who want to develop their confidence, self-awareness and
-              leadership skills.
+              Women who have just stepped into leadership, or are about to. Women who know they&rsquo;re capable
+              but want to feel it, not just know it.
             </p>
           </div>
           <Prose className="max-w-[36rem] lg:col-span-6 lg:col-start-7 lg:pt-6">
             <p>
-              It can support women preparing for greater responsibility, growing in their current roles, navigating
-              change or considering the next stage of their careers.
+              If you&rsquo;ve recently been promoted, taken on a bigger team, or found yourself in rooms where you&rsquo;re
+              suddenly the one expected to lead, this is for you. You might be questioning your decisions more than
+              you used to. Second-guessing how you come across. Wondering if everyone else feels more certain than you do.
             </p>
-            <p>
-              For organisations, it offers an opportunity to invest in women as individuals, while supporting the
-              development of skills that matter across the workplace: communication, decision-making, professional
-              relationships and taking initiative.
-            </p>
-            <p>
-              The value lies in the personal approach. Rather than asking every participant to work through the same
-              challenges, the programme allows each woman to focus on the skills, behaviours and goals most relevant to
-              her role and ambitions.
+            <p className="text-fg">
+              For organisations investing in their women stepping into leadership, this is where that investment
+              lands.
             </p>
           </Prose>
         </div>
@@ -199,9 +198,9 @@ export default function ProgrammePage() {
 
       {/* 3. What Women Take Away */}
       <section className="mx-auto max-w-7xl px-6 py-24 lg:px-10 lg:py-32">
-        <Heading center>What Women Take Away</Heading>
+        <Heading center>What you leave with</Heading>
         <p className="mx-auto mt-8 max-w-[52ch] text-center text-[1.1rem] leading-[1.75] text-muted">
-          Every woman&rsquo;s experience is different, but the programme is designed to help her develop:
+          Six weeks from now, something will be different.
         </p>
         <ul className="mt-16 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-5">
           {TAKEAWAYS.map((t) => (
@@ -215,6 +214,32 @@ export default function ProgrammePage() {
             </li>
           ))}
         </ul>
+      </section>
+
+      {/* 3b. What changes (nuova sezione, testo di Liz del 2 dicembre) */}
+      <section className="bg-alt text-alt-fg">
+        <div className="mx-auto max-w-7xl px-6 py-24 lg:px-10 lg:py-32">
+          <Heading center>What changes</Heading>
+          <p className="mx-auto mt-8 max-w-[56ch] text-center text-[1.1rem] leading-[1.75] text-alt-muted">
+            This is what women tell us shifts: in the room, in the meeting, in the moment it matters.
+          </p>
+          <ul className="mt-16 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-5">
+            {CHANGES.map((c) => (
+              <li key={c.title} className="border-t border-gold pt-6">
+                <svg viewBox="0 0 24 24" className="h-6 w-6 text-label" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10" />
+                  <path d="M8 12h8M13 8.5l3.5 3.5-3.5 3.5" />
+                </svg>
+                <h3 className="mt-4 font-serif text-[1.45rem] leading-[1.2]">{c.title}</h3>
+                <p className="mt-3 text-[1rem] leading-[1.65] text-alt-muted">{c.text}</p>
+              </li>
+            ))}
+          </ul>
+          <p className="mx-auto mt-16 max-w-[60ch] text-center font-serif text-[1.3rem] leading-[1.45] italic">
+            For organisations: these are the behaviours that change how a woman shows up for her team, her
+            stakeholders, and the work.
+          </p>
+        </div>
       </section>
 
       {/* 4. Three Elements That Make the Experience */}
@@ -239,7 +264,7 @@ export default function ProgrammePage() {
         </div>
       </section>
 
-      {/* 5. How It All Comes Together — TODO: nuova foto in arrivo da Liz */}
+      {/* 5. How It All Comes Together. TODO: nuova foto in arrivo da Liz */}
       <SplitPanel
         media={
           <img

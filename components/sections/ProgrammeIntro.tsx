@@ -25,7 +25,7 @@ export default function ProgrammeIntro({ band = true }: { band?: boolean }) {
         </p>
         <p className="mx-auto mt-10 max-w-[58ch] text-[1.125rem] leading-[1.8] text-muted">
           Designed from more than a decade of working with and developing people, the programme brings together three
-          connected forms of support — each with a distinct role in your six-week experience.
+          connected forms of support, each with a distinct role in your six-week experience.
         </p>
       </div>
       <Divider />
